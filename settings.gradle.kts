@@ -21,3 +21,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "EffectiveMobileTest"
 include(":app")
+include(":core")
+include(":data")
+include(":domain")
